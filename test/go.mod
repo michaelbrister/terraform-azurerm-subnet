@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-subnet/test
+module github.com/michaelbrister/terraform-azurerm-subnet/test
 
 go 1.26.0
 

@@ -8,7 +8,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "subnet" {
-  source               = "../tf-module-azurerm-subnet"
+  source               = "../terraform-azurerm-subnet"
   workload             = "orders"
   environment          = "dev"
   resource_group_name  = "rg-orders-dev-eus-01"
